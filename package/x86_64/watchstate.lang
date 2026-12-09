@@ -1,0 +1,181 @@
+[zh-cn]
+name = "WatchState"
+auth = "Venel"
+descript = "WatchState 在 TNAS 上同步 Plex、Jellyfin 与 Emby 的播放进度。应用以非 root 的 Docker 容器运行，数据库保存在应用数据目录中。"
+release_note = "1. 首次提供 WatchState 1.11.1 的 TOS 软件包。</br>2. x86_64 与 aarch64 镜像按 Docker Hub 摘要固定。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。网页界面使用主机端口 18080。首次打开时请在界面中创建管理员账户。停止应用不会删除 DockerAppData 中的数据。"
+
+[zh-hk]
+name = "WatchState"
+auth = "Venel"
+descript = "WatchState 在 TNAS 上同步 Plex、Jellyfin 與 Emby 的播放進度。應用以非 root 的 Docker 容器運行，資料庫保存在應用資料目錄中。"
+release_note = "1. 首次提供 WatchState 1.11.1 的 TOS 套件。</br>2. x86_64 與 aarch64 映像按 Docker Hub 摘要固定。"
+important = "需要從 TOS 應用中心安裝並啟用 DockerEngine。網頁介面使用主機連接埠 18080。首次開啟時請在介面中建立管理員帳戶。停止應用不會刪除 DockerAppData 中的資料。"
+
+[en-us]
+name = "WatchState"
+auth = "Venel"
+descript = "WatchState synchronises playback state between Plex, Jellyfin and Emby on your TNAS. It runs as a non-root Docker container and stores its database in the application data directory."
+release_note = "1. First TOS package for WatchState 1.11.1.</br>2. x86_64 and aarch64 images pinned to Docker Hub digests."
+important = "Requires DockerEngine from the TOS App Center. The web interface uses host port 18080. On first visit, create the administrator account in the interface. Stopping the app does not delete data under DockerAppData."
+
+[ko-kr]
+name = "WatchState"
+auth = "Venel"
+descript = "WatchState는 TNAS에서 Plex, Jellyfin, Emby의 재생 상태를 동기화합니다. 비루트 Docker 컨테이너로 실행되며 데이터베이스는 애플리케이션 데이터 디렉터리에 저장됩니다."
+release_note = "1. WatchState 1.11.1의 첫 TOS 패키지입니다.</br>2. x86_64와 aarch64 이미지는 Docker Hub 다이제스트로 고정됩니다."
+important = "TOS 앱 센터에서 DockerEngine을 설치하고 활성화해야 합니다. 웹 인터페이스는 호스트 포트 18080을 사용합니다. 처음 열 때 인터페이스에서 관리자 계정을 만드세요. 앱을 중지해도 DockerAppData의 데이터는 삭제되지 않습니다."
+
+[ja-jp]
+name = "WatchState"
+auth = "Venel"
+descript = "WatchState は TNAS 上で Plex、Jellyfin、Emby の再生状態を同期します。非 root の Docker コンテナとして動作し、データベースはアプリケーションのデータディレクトリに保存します。"
+release_note = "1. WatchState 1.11.1 の初回 TOS パッケージです。</br>2. x86_64 と aarch64 のイメージを Docker Hub のダイジェストで固定しています。"
+important = "TOS アプリセンターから DockerEngine のインストールと有効化が必要です。Web 画面はホストポート 18080 を使います。初回アクセス時に画面で管理者アカウントを作成してください。停止しても DockerAppData のデータは削除されません。"
+
+[de-de]
+name = "WatchState"
+auth = "Venel"
+descript = "WatchState synchronisiert den Wiedergabestatus zwischen Plex, Jellyfin und Emby auf Ihrem TNAS. Es läuft als nicht-root Docker-Container und speichert die Datenbank im Anwendungsdatenverzeichnis."
+release_note = "1. Erstes TOS-Paket für WatchState 1.11.1.</br>2. Images für x86_64 und aarch64 sind auf Docker-Hub-Digests festgelegt."
+important = "DockerEngine muss über das TOS App Center installiert und aktiviert werden. Die Weboberfläche nutzt Host-Port 18080. Beim ersten Besuch legen Sie das Administratorkonto in der Oberfläche an. Ein Stopp löscht keine Daten unter DockerAppData."
+
+[fr-fr]
+name = "WatchState"
+auth = "Venel"
+descript = "WatchState synchronise l'état de lecture entre Plex, Jellyfin et Emby sur votre TNAS. Il s'exécute dans un conteneur Docker non root et conserve sa base dans le répertoire de données de l'application."
+release_note = "1. Premier paquet TOS pour WatchState 1.11.1.</br>2. Images x86_64 et aarch64 épinglées par digest Docker Hub."
+important = "DockerEngine doit être installé et activé depuis l'App Center TOS. L'interface web utilise le port hôte 18080. À la première visite, créez le compte administrateur dans l'interface. L'arrêt de l'application ne supprime pas les données sous DockerAppData."
+
+[it-it]
+name = "WatchState"
+auth = "Venel"
+descript = "WatchState sincronizza lo stato di riproduzione tra Plex, Jellyfin ed Emby sul TNAS. Viene eseguito come contenitore Docker non root e conserva il database nella directory dati dell'applicazione."
+release_note = "1. Primo pacchetto TOS per WatchState 1.11.1.</br>2. Immagini x86_64 e aarch64 fissate ai digest di Docker Hub."
+important = "Richiede DockerEngine installato e attivato dall'App Center TOS. L'interfaccia web usa la porta host 18080. Alla prima visita creare l'account amministratore nell'interfaccia. L'arresto non elimina i dati in DockerAppData."
+
+[es-es]
+name = "WatchState"
+auth = "Venel"
+descript = "WatchState sincroniza el estado de reproducción entre Plex, Jellyfin y Emby en su TNAS. Se ejecuta como un contenedor Docker sin root y guarda la base de datos en el directorio de datos de la aplicación."
+release_note = "1. Primer paquete TOS de WatchState 1.11.1.</br>2. Imágenes x86_64 y aarch64 fijadas a resúmenes de Docker Hub."
+important = "Requiere DockerEngine instalado y activado desde el App Center de TOS. La interfaz web usa el puerto de host 18080. En la primera visita, cree la cuenta de administrador en la interfaz. Detener la aplicación no borra los datos de DockerAppData."
+
+[hu-hu]
+name = "WatchState"
+auth = "Venel"
+descript = "A WatchState szinkronizálja a lejátszási állapotot a Plex, a Jellyfin és az Emby között a TNAS-on. Nem root Docker-konténerként fut, az adatbázist az alkalmazás adatkönyvtárában tárolja."
+release_note = "1. A WatchState 1.11.1 első TOS csomagja.</br>2. Az x86_64 és aarch64 képek Docker Hub kivonathoz vannak rögzítve."
+important = "A DockerEngine telepítése és engedélyezése szükséges a TOS App Centerből. A webes felület a 18080-as gazdaportot használja. Első megnyitáskor hozza létre a rendszergazdai fiókot a felületen. A leállítás nem törli a DockerAppData adatait."
+
+[pl-pl]
+name = "WatchState"
+auth = "Venel"
+descript = "WatchState synchronizuje stan odtwarzania między Plex, Jellyfin i Emby na TNAS. Działa jako kontener Docker bez roota i przechowuje bazę w katalogu danych aplikacji."
+release_note = "1. Pierwszy pakiet TOS dla WatchState 1.11.1.</br>2. Obrazy x86_64 i aarch64 przypięte do skrótów Docker Hub."
+important = "Wymaga instalacji i włączenia DockerEngine z TOS App Center. Interfejs WWW używa portu hosta 18080. Przy pierwszej wizycie utwórz konto administratora w interfejsie. Zatrzymanie nie usuwa danych w DockerAppData."
+
+[tr-tr]
+name = "WatchState"
+auth = "Venel"
+descript = "WatchState, TNAS üzerinde Plex, Jellyfin ve Emby arasında oynatma durumunu eşitler. Root olmayan bir Docker kapsayıcısı olarak çalışır ve veritabanını uygulama veri dizininde tutar."
+release_note = "1. WatchState 1.11.1 için ilk TOS paketi.</br>2. x86_64 ve aarch64 imajları Docker Hub özetlerine sabitlendi."
+important = "TOS App Center üzerinden DockerEngine kurulmalı ve etkinleştirilmelidir. Web arayüzü 18080 ana bilgisayar bağlantı noktasını kullanır. İlk ziyarette arayüzden yönetici hesabını oluşturun. Durdurmak DockerAppData verilerini silmez."
+
+[ru-ru]
+name = "WatchState"
+auth = "Venel"
+descript = "WatchState синхронизирует состояние просмотра между Plex, Jellyfin и Emby на TNAS. Приложение работает в контейнере Docker без root и хранит базу в каталоге данных приложения."
+release_note = "1. Первый пакет TOS для WatchState 1.11.1.</br>2. Образы x86_64 и aarch64 закреплены по дайджестам Docker Hub."
+important = "Нужно установить и включить DockerEngine из TOS App Center. Веб-интерфейс использует порт узла 18080. При первом входе создайте учётную запись администратора в интерфейсе. Остановка не удаляет данные в DockerAppData."
+
+[pt-pt]
+name = "WatchState"
+auth = "Venel"
+descript = "O WatchState sincroniza o estado de reprodução entre Plex, Jellyfin e Emby no TNAS. Corre como contentor Docker sem root e guarda a base de dados no diretório de dados da aplicação."
+release_note = "1. Primeiro pacote TOS do WatchState 1.11.1.</br>2. Imagens x86_64 e aarch64 fixadas aos resumos do Docker Hub."
+important = "Requer o DockerEngine instalado e ativado a partir do TOS App Center. A interface web usa a porta de anfitrião 18080. Na primeira visita, crie a conta de administrador na interface. Parar a aplicação não apaga os dados em DockerAppData."
+
+[cs-cz]
+name = "WatchState"
+auth = "Venel"
+descript = "WatchState synchronizuje stav přehrávání mezi Plex, Jellyfin a Emby na TNAS. Běží jako Docker kontejner bez uživatele root a ukládá databázi do datového adresáře aplikace."
+release_note = "1. První balíček TOS pro WatchState 1.11.1.</br>2. Obrazy x86_64 a aarch64 jsou připnuté k otiskům Docker Hub."
+important = "Vyžaduje instalaci a povolení DockerEngine z TOS App Center. Webové rozhraní používá port hostitele 18080. Při první návštěvě vytvořte účet správce v rozhraní. Zastavení nesmaže data v DockerAppData."
+
+[da-dk]
+name = "WatchState"
+auth = "Venel"
+descript = "WatchState synkroniserer afspilningsstatus mellem Plex, Jellyfin og Emby på din TNAS. Den kører som en Docker-container uden root og gemmer databasen i programmets datamappe."
+release_note = "1. Første TOS-pakke til WatchState 1.11.1.</br>2. x86_64- og aarch64-images er fastgjort til Docker Hub-digests."
+important = "Kræver at DockerEngine installeres og aktiveres fra TOS App Center. Webfladen bruger værtsport 18080. Opret administratorkontoen i fladen ved første besøg. Stop sletter ikke data under DockerAppData."
+
+[nl-nl]
+name = "WatchState"
+auth = "Venel"
+descript = "WatchState synchroniseert de afspeelstatus tussen Plex, Jellyfin en Emby op uw TNAS. Het draait als een Docker-container zonder root en bewaart de database in de gegevensmap van de toepassing."
+release_note = "1. Eerste TOS-pakket voor WatchState 1.11.1.</br>2. x86_64- en aarch64-images vastgezet op Docker Hub-digests."
+important = "Vereist dat DockerEngine is geïnstalleerd en ingeschakeld via het TOS App Center. De webinterface gebruikt hostpoort 18080. Maak bij het eerste bezoek het beheerdersaccount in de interface. Stoppen verwijdert geen gegevens onder DockerAppData."
+
+[nb-no]
+name = "WatchState"
+auth = "Venel"
+descript = "WatchState synkroniserer avspillingsstatus mellom Plex, Jellyfin og Emby på TNAS. Det kjører som en Docker-container uten root og lagrer databasen i programmets datamappe."
+release_note = "1. Første TOS-pakke for WatchState 1.11.1.</br>2. x86_64- og aarch64-avbildninger er festet til Docker Hub-digester."
+important = "Krever at DockerEngine installeres og aktiveres fra TOS App Center. Nettgrensesnittet bruker vertsport 18080. Opprett administratorkontoen i grensesnittet ved første besøk. Stopping sletter ikke data under DockerAppData."
+
+[sv-se]
+name = "WatchState"
+auth = "Venel"
+descript = "WatchState synkroniserar uppspelningsstatus mellan Plex, Jellyfin och Emby på din TNAS. Det körs som en Docker-container utan root och sparar databasen i programmets datakatalog."
+release_note = "1. Första TOS-paketet för WatchState 1.11.1.</br>2. x86_64- och aarch64-avbildningar är fästa vid Docker Hub-digest."
+important = "Kräver att DockerEngine installeras och aktiveras från TOS App Center. Webbgränssnittet använder värdport 18080. Skapa administratörskontot i gränssnittet vid första besöket. Stopp tar inte bort data under DockerAppData."
+
+[el-gr]
+name = "WatchState"
+auth = "Venel"
+descript = "Το WatchState συγχρονίζει την κατάσταση αναπαραγωγής μεταξύ Plex, Jellyfin και Emby στο TNAS. Εκτελείται ως κοντέινερ Docker χωρίς root και αποθηκεύει τη βάση στον κατάλογο δεδομένων της εφαρμογής."
+release_note = "1. Πρώτο πακέτο TOS για το WatchState 1.11.1.</br>2. Οι εικόνες x86_64 και aarch64 είναι καρφιτσωμένες σε digest του Docker Hub."
+important = "Απαιτείται εγκατάσταση και ενεργοποίηση του DockerEngine από το TOS App Center. Η διεπαφή ιστού χρησιμοποιεί τη θύρα κεντρικού υπολογιστή 18080. Στην πρώτη επίσκεψη δημιουργήστε τον λογαριασμό διαχειριστή στη διεπαφή. Η διακοπή δεν διαγράφει δεδομένα στο DockerAppData."
+
+[ro-ro]
+name = "WatchState"
+auth = "Venel"
+descript = "WatchState sincronizează starea de redare între Plex, Jellyfin și Emby pe TNAS. Rulează ca un container Docker fără root și păstrează baza de date în directorul de date al aplicației."
+release_note = "1. Primul pachet TOS pentru WatchState 1.11.1.</br>2. Imaginile x86_64 și aarch64 sunt fixate pe rezumate Docker Hub."
+important = "Necesită instalarea și activarea DockerEngine din TOS App Center. Interfața web folosește portul gazdă 18080. La prima vizită, creați contul de administrator în interfață. Oprirea nu șterge datele din DockerAppData."
+
+[th-th]
+name = "WatchState"
+auth = "Venel"
+descript = "WatchState ซิงก์สถานะการรับชมระหว่าง Plex, Jellyfin และ Emby บน TNAS ทำงานเป็นคอนเทนเนอร์ Docker ที่ไม่ใช่ root และเก็บฐานข้อมูลไว้ในไดเรกทอรีข้อมูลของแอป"
+release_note = "1. แพ็กเกจ TOS แรกของ WatchState 1.11.1</br>2. อิมเมจ x86_64 และ aarch64 ถูกปักด้วยไดเจสต์ของ Docker Hub"
+important = "ต้องติดตั้งและเปิดใช้งาน DockerEngine จาก TOS App Center ส่วนติดต่อเว็บใช้พอร์ตโฮสต์ 18080 เมื่อเปิดครั้งแรกให้สร้างบัญชีผู้ดูแลในส่วนติดต่อ การหยุดแอปไม่ลบข้อมูลใน DockerAppData"
+
+[vi-vn]
+name = "WatchState"
+auth = "Venel"
+descript = "WatchState đồng bộ trạng thái xem giữa Plex, Jellyfin và Emby trên TNAS. Ứng dụng chạy trong vùng chứa Docker không phải root và lưu cơ sở dữ liệu trong thư mục dữ liệu của ứng dụng."
+release_note = "1. Gói TOS đầu tiên cho WatchState 1.11.1.</br>2. Image x86_64 và aarch64 được ghim theo digest Docker Hub."
+important = "Cần cài và bật DockerEngine từ TOS App Center. Giao diện web dùng cổng máy chủ 18080. Lần truy cập đầu, hãy tạo tài khoản quản trị trong giao diện. Dừng ứng dụng không xóa dữ liệu trong DockerAppData."
+
+[id-id]
+name = "WatchState"
+auth = "Venel"
+descript = "WatchState menyinkronkan status pemutaran antara Plex, Jellyfin, dan Emby di TNAS. Aplikasi berjalan sebagai kontainer Docker non-root dan menyimpan basis data di direktori data aplikasi."
+release_note = "1. Paket TOS pertama untuk WatchState 1.11.1.</br>2. Image x86_64 dan aarch64 disematkan ke digest Docker Hub."
+important = "Memerlukan DockerEngine yang dipasang dan diaktifkan dari TOS App Center. Antarmuka web memakai port host 18080. Pada kunjungan pertama, buat akun administrator di antarmuka. Menghentikan aplikasi tidak menghapus data di DockerAppData."
+
+[ar-sa]
+name = "WatchState"
+auth = "Venel"
+descript = "يزامن WatchState حالة التشغيل بين Plex وJellyfin وEmby على TNAS. يعمل داخل حاوية Docker دون صلاحيات الجذر ويحفظ قاعدة البيانات في مجلد بيانات التطبيق."
+release_note = "1. أول حزمة TOS لتطبيق WatchState 1.11.1.</br>2. صور x86_64 وaarch64 مثبتة على بصمات Docker Hub."
+important = "يلزم تثبيت DockerEngine وتفعيله من TOS App Center. تستخدم واجهة الويب منفذ المضيف 18080. عند أول زيارة أنشئ حساب المسؤول من الواجهة. إيقاف التطبيق لا يحذف بيانات DockerAppData."
+
+[he-il]
+name = "WatchState"
+auth = "Venel"
+descript = "WatchState מסנכרן את מצב הצפייה בין Plex, Jellyfin ו-Emby ב-TNAS. היישום רץ במכולת Docker ללא root ושומר את מסד הנתונים בתיקיית הנתונים של היישום."
+release_note = "1. חבילת TOS ראשונה עבור WatchState 1.11.1.</br>2. תמונות x86_64 ו-aarch64 מוצמדות ל-digest של Docker Hub."
+important = "נדרשת התקנה והפעלה של DockerEngine מ-TOS App Center. ממשק האינטרנט משתמש בפורט המארח 18080. בביקור הראשון יש ליצור חשבון מנהל בממשק. עצירה אינה מוחקת נתונים תחת DockerAppData."

@@ -1,0 +1,30 @@
+{
+  "name": "arabcoders/watchstate",
+  "registry": "docker.io",
+  "source": "https://hub.docker.com/r/arabcoders/watchstate",
+  "upstream": "https://github.com/arabcoders/watchstate",
+  "license": "MIT",
+  "tag": "v1.11.1",
+  "package_version": "1.11.1",
+  "index_digest": "sha256:72c6d13772418b029ea03c764227156fa736e4e834d751fc2dc2dff6ed99c7b5",
+  "index_media_type": "application/vnd.oci.image.index.v1+json",
+  "verified_at": "2026-12-09T08:40:00Z",
+  "digest_kind": "oci-image-manifest",
+  "note": "manifest_digest is the per-architecture OCI image manifest referenced by the multi-arch index. It is not the index digest and not the config blob digest. The tag latest points at the same index and is not used.",
+  "architectures": {
+    "x86_64": {
+      "os": "linux",
+      "architecture": "amd64",
+      "manifest_digest": "sha256:6f08e544fcc818a882fa91597d0eac0e36d79b0e76175c9afcfdfa28018ce724",
+      "manifest_media_type": "application/vnd.oci.image.manifest.v1+json",
+      "config_digest": "sha256:0df10434b1ab23ddbbd3bca8ed4ca19919125e92f09bcf380b37035156f91425"
+    },
+    "aarch64": {
+      "os": "linux",
+      "architecture": "arm64",
+      "manifest_digest": "sha256:a9b6b5e1f9347a80e9350324eb26eef5d61c8faac9f531fba98278632e995e36",
+      "manifest_media_type": "application/vnd.oci.image.manifest.v1+json",
+      "config_digest": "sha256:46d036134a2764173360ed18d07233ea648dd55098482889f30f38110bdbaacb"
+    }
+  }
+}
