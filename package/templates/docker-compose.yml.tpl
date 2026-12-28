@@ -6,7 +6,7 @@ version: "3.8"
 
 services:
   watchstate:
-    image: docker.io/arabcoders/watchstate:v1.11.1@__MANIFEST_DIGEST__
+    image: docker.io/arabcoders/watchstate:v1.11.3@__MANIFEST_DIGEST__
     container_name: watchstate
     restart: unless-stopped
     init: true

@@ -56,7 +56,7 @@ for platform in ("x86_64", "aarch64"):
     compose = template.replace("__MANIFEST_DIGEST__", digest)
     if any(token in compose for token in forbidden):
         raise SystemExit(f"forbidden token in {platform} compose")
-    if f"watchstate:v1.11.1@{digest}" not in compose:
+    if f"watchstate:v1.11.3@{digest}" not in compose:
         raise SystemExit("image pin was not rendered")
     compose_out = compose.encode()
 
