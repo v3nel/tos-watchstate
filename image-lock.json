@@ -15,20 +15,20 @@
     "x86_64": {
       "os": "linux",
       "architecture": "amd64",
-      "manifest_digest": "sha256:6f08e544fcc818a882fa91597d0eac0e36d79b0e76175c9afcfdfa28018ce724",
+      "manifest_digest": "sha256:f2a83d51752caba72a8725f1371e9109f539c09dbaf1dd6da124b910ce1e561e",
       "manifest_media_type": "application/vnd.oci.image.manifest.v1+json",
       "config_digest": "sha256:0df10434b1ab23ddbbd3bca8ed4ca19919125e92f09bcf380b37035156f91425",
       "digest": "sha256:f2a83d51752caba72a8725f1371e9109f539c09dbaf1dd6da124b910ce1e561e",
-      "reference": "arabcoders/watchstate:v1.11.3@sha256:f2a83d51752caba72a8725f1371e9109f539c09dbaf1dd6da124b910ce1e561e"
+      "reference": "docker.io/arabcoders/watchstate:v1.11.3@sha256:f2a83d51752caba72a8725f1371e9109f539c09dbaf1dd6da124b910ce1e561e"
     },
     "aarch64": {
       "os": "linux",
       "architecture": "arm64",
-      "manifest_digest": "sha256:a9b6b5e1f9347a80e9350324eb26eef5d61c8faac9f531fba98278632e995e36",
+      "manifest_digest": "sha256:d5aa245fabdd2b47e8f0c175504f25cd63b529c6f83b3f005bfa8984eac103ce",
       "manifest_media_type": "application/vnd.oci.image.manifest.v1+json",
       "config_digest": "sha256:46d036134a2764173360ed18d07233ea648dd55098482889f30f38110bdbaacb",
       "digest": "sha256:d5aa245fabdd2b47e8f0c175504f25cd63b529c6f83b3f005bfa8984eac103ce",
-      "reference": "arabcoders/watchstate:v1.11.3@sha256:d5aa245fabdd2b47e8f0c175504f25cd63b529c6f83b3f005bfa8984eac103ce"
+      "reference": "docker.io/arabcoders/watchstate:v1.11.3@sha256:d5aa245fabdd2b47e8f0c175504f25cd63b529c6f83b3f005bfa8984eac103ce"
     }
   }
 }
