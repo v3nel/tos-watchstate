@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WatchState for TerraMaster TOS 7 — help and privacy policy</title>
+<style>
+body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px;line-height:1.55;color:#1f2937;background:#fff}
+h1{font-size:1.8em;margin-bottom:.2em}h2{margin-top:1.8em;border-bottom:1px solid #e5e7eb;padding-bottom:.2em}
+code,pre{background:#f3f4f6;border-radius:4px;padding:2px 5px;font-family:ui-monospace,Menlo,Consolas,monospace}
+nav a{margin-right:14px}.muted{color:#6b7280;font-size:.9em}
+</style>
+</head>
+<body>
+<h1>WatchState for TerraMaster TOS 7</h1>
+<p class="muted">Package 1.11.1 · publisher Venel · upstream license: MIT</p>
+<nav><a href="#usage">How to use</a><a href="#details">Technical details</a><a href="#privacy">Privacy policy</a><a href="#support">Support</a></nav>
+<p>Self-hosted play-state synchronization tool for Jellyfin, Plex, and Emby media servers.</p>
+<h2 id="usage">How to use</h2>
+<ol>
+<li>Install DockerEngine from the TOS App Center if not already installed, then install WatchState.</li>
+<li>Open WatchState from the TOS desktop or navigate to the configured NAS port.</li>
+</ol>
+<h2 id="details">Technical details</h2>
+<ul>
+<li>Docker image: <code>docker.io/arabcoders/watchstate:v1.11.1</code> from Docker Hub, pinned by per-architecture SHA-256 digest (x86_64 and aarch64).</li>
+<li>Runs as non-root UID:GID <code>1000:1000</code> with <code>cap_drop: [ALL]</code>, <code>no-new-privileges:true</code>, <code>init: true</code>, <code>stop_grace_period: 30s</code>; no privileged mode, no host network.</li>
+<li>Ports (NAS → container):<ul><li><code>18080 → 8080 (Web UI)</code></li></ul></li>
+<li>Data folders (NAS → container):<ul><li><code>/Volume1/DockerAppData/watchstate/config → /config</code></li></ul></li>
+<li>No timezone is forced: the container uses the NAS timezone.</li>
+</ul>
+<h2 id="privacy">Privacy policy</h2>
+<p class="muted">Last updated: 2026-12-28. Source copy: <a href="https://github.com/v3nel/tos-watchstate/blob/main/PRIVACY.md">PRIVACY.md</a>.</p>
+<h3>1. Who is responsible (Data Controller)</h3>
+<p>The app is self-hosted on your NAS. You are the only controller of its data. The package author (Venel) runs no server for it and receives no data: no telemetry, analytics, or crash reports are added.</p>
+<h3>2. What is stored, and where</h3>
+<ul><li>SQLite database, backend server configurations, API keys, and logs under /Volume1/DockerAppData/watchstate/config.</li></ul>
+<h3>3. Retention period</h3>
+<p>Play-state history and configuration remain in /Volume1/DockerAppData/watchstate/config until you remove them. Uninstalling keeps the data folder unless you choose to delete the application data; when you do, it is permanently removed.</p>
+<h3>4. Your rights &amp; self-service procedure (Access, Rectification, Export, Deletion)</h3>
+<ul>
+<li><strong>Access</strong>: Open the application UI or browse <code>/Volume1/DockerAppData/watchstate</code> in the TOS File Manager.</li>
+<li><strong>Rectification (Correction)</strong>: Edit records directly in the application UI or edit config files in <code>/Volume1/DockerAppData/watchstate</code>.</li>
+<li><strong>Portability (Export)</strong>: Export from the application UI or copy <code>/Volume1/DockerAppData/watchstate</code> via TOS File Manager.</li>
+<li><strong>Erasure (Deletion)</strong>: Delete items in the UI, or uninstall with "Delete application data" in App Center, or remove <code>/Volume1/DockerAppData/watchstate</code>.</li>
+</ul>
+<p>If other users access your NAS instance, you are responsible for answering their requests (GDPR Articles 15–21 where applicable).</p>
+<h3>5. Security measures</h3>
+<ul>
+<li>Container runs as non-root UID:GID <code>1000:1000</code> with <code>cap_drop: [ALL]</code>, <code>no-new-privileges:true</code>, <code>init: true</code>, and no hardcoded secrets.</li>
+<li>Keep the NAS and the app updated, use strong passwords, and do not expose the port to the Internet without an HTTPS reverse proxy.</li>
+</ul>
+<h3>6. Third-party APIs &amp; data sharing</h3>
+<p>The TOS 7 package shares nothing with third parties. Outbound network connections and third-party APIs used by the application:</p>
+<ul><li>WatchState communicates only with the Jellyfin, Plex, or Emby servers you explicitly configure.</li>
+<li>No data is sent to the TOS package author or to any analytics/telemetry service.</li></ul>
+<h3>7. Deletion channel and contact</h3>
+<ul>
+<li><strong>Deletion channel</strong>: App Center → WatchState → Uninstall → delete application data, or delete <code>/Volume1/DockerAppData/watchstate</code> in TOS File Manager.</li>
+<li><strong>Package or policy questions</strong>: <a href="https://github.com/v3nel/tos-watchstate/issues">https://github.com/v3nel/tos-watchstate/issues</a> (do not post personal data).</li>
+</ul>
+<h2 id="support">Support</h2>
+<ul>
+<li>Package: <a href="https://github.com/v3nel/tos-watchstate">https://github.com/v3nel/tos-watchstate</a></li>
+<li>Application (upstream): <a href="https://github.com/arabcoders/watchstate">https://github.com/arabcoders/watchstate</a> · issues: <a href="https://github.com/arabcoders/watchstate/issues">https://github.com/arabcoders/watchstate/issues</a></li>
+</ul>
+</body>
+</html>

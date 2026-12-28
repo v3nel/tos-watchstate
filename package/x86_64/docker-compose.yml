@@ -9,6 +9,10 @@ services:
     image: docker.io/arabcoders/watchstate:v1.11.1@sha256:6f08e544fcc818a882fa91597d0eac0e36d79b0e76175c9afcfdfa28018ce724
     container_name: watchstate
     restart: unless-stopped
+    init: true
+    stop_grace_period: 30s
+    cap_drop:
+      - ALL
     security_opt:
       - no-new-privileges:true
     user: "1000:1000"

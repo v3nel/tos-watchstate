@@ -1,0 +1,7 @@
+WatchState for TerraMaster TOS 7
+
+Upstream project: WatchState (https://github.com/arabcoders/watchstate)
+Upstream license: MIT License
+Docker Hub image: docker.io/arabcoders/watchstate
+
+TOS 7 packaging scripts and metadata: Copyright (c) 2026 Venel (MIT License).
