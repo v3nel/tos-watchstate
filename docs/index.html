@@ -13,7 +13,7 @@ nav a{margin-right:14px}.muted{color:#6b7280;font-size:.9em}
 </head>
 <body>
 <h1>WatchState for TerraMaster TOS 7</h1>
-<p class="muted">Package 1.11.1 · publisher Venel · upstream license: MIT</p>
+<p class="muted">Package 1.11.3 · publisher Venel · upstream license: MIT</p>
 <nav><a href="#usage">How to use</a><a href="#details">Technical details</a><a href="#privacy">Privacy policy</a><a href="#support">Support</a></nav>
 <p>Self-hosted play-state synchronization tool for Jellyfin, Plex, and Emby media servers.</p>
 <h2 id="usage">How to use</h2>
@@ -23,7 +23,7 @@ nav a{margin-right:14px}.muted{color:#6b7280;font-size:.9em}
 </ol>
 <h2 id="details">Technical details</h2>
 <ul>
-<li>Docker image: <code>docker.io/arabcoders/watchstate:v1.11.1</code> from Docker Hub, pinned by per-architecture SHA-256 digest (x86_64 and aarch64).</li>
+<li>Docker image: <code>docker.io/arabcoders/watchstate:v1.11.3</code> from Docker Hub, pinned by per-architecture SHA-256 digest (x86_64 and aarch64).</li>
 <li>Runs as non-root UID:GID <code>1000:1000</code> with <code>cap_drop: [ALL]</code>, <code>no-new-privileges:true</code>, <code>init: true</code>, <code>stop_grace_period: 30s</code>; no privileged mode, no host network.</li>
 <li>Ports (NAS → container):<ul><li><code>18080 → 8080 (Web UI)</code></li></ul></li>
 <li>Data folders (NAS → container):<ul><li><code>/Volume1/DockerAppData/watchstate/config → /config</code></li></ul></li>
